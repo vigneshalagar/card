@@ -7,7 +7,7 @@ body{
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color:#098fd1;
+    background-color:#27495a;
 
 }
 .profil-card{
@@ -20,6 +20,17 @@ body{
     box-shadow: 0 5px 10px rgba(0,0,0,0.1);
     border-radius: 24px;
     padding: 25px;
+    position: relative;
+}
+.profil-card::before{
+    content: "";
+    position: absolute;
+    height: 36%;
+    width: 100%;
+    background-color: #0fffff;
+    top: 0;
+    left: 0;
+    border-radius: 24px 24px 0 0;
 }
 
 .image{
@@ -79,6 +90,44 @@ body{
 .profil-card .buttons{
     display: flex;
     align-items: center;
-    /* margin-top: 25px; */
+    margin-top: 25px;
 
+}
+
+.buttons .button{
+    background-color:#0fffff ;
+    padding: 8px 24px;
+    margin: 0 10px;
+    border-radius: 24px;
+    border: none;
+    font-size: 14px;
+    font-weight: 400;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.buttons .button:hover{
+    background-color:#07bdbd ;
+}
+
+.profil-card .analytics{
+    display: flex;
+    align-items: center;
+    margin: 25px; 
+}
+.analytics .data{
+    display: flex;
+    align-items: center;
+    color: #333;
+    padding: 0 20px;
+    border-right: 2px solid #e7e7e7;
+}
+
+.data:last-child{
+    border-right: none;
+}
+
+.data i {
+    font-size: 10px;
+    margin-right: 6px;
 }
